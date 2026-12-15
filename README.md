@@ -6,6 +6,8 @@ Games people made with OpenAI's GPT-6.3 Astra, in the browser and in Unreal, God
 
 **149 games · 12 with the creator's prompt · 58 playable · updated Dec 14, 2026**
 
+**Star this repo to come back for more: new games are added as creators post them.**
+
 ## Games
 
 Games with the creator's prompt come first.
