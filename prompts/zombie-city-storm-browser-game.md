@@ -1,6 +1,6 @@
 # Zombie City in a Storm, Playable in a Browser
 
-By [Token Gremlin](https://x.com/TokenGremlin) · [View on X](https://x.com/TokenGremlin/status/2131546330287784256) · posted Dec 12, 2026
+By [Token Gremlin](https://x.com/TokenGremlin) · [View on X](https://x.com/TokenGremlin/status/2131546330287784256) · [Play](https://blackrain-last-district-7gz.tokengremlin.chatgpt.site) · posted Dec 12, 2026
 
 ## Prompt
 
