@@ -1,6 +1,6 @@
 # Dark Fantasy RPG with a Gothic Cathedral
 
-By [Token Gremlin](https://x.com/TokenGremlin) · [View on X](https://x.com/TokenGremlin/status/2131539183445446770) · posted Dec 11, 2026
+By [Token Gremlin](https://x.com/TokenGremlin) · [View on X](https://x.com/TokenGremlin/status/2131539183445446770) · [Play](https://vespers-requiem.tokengremlin.chatgpt.site/) · posted Dec 11, 2026
 
 ## Prompt
 
