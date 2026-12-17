@@ -1,10 +1,12 @@
 # Awesome GPT-6.3 Astra Games
 
-A curated list of 255 games people made with OpenAI's GPT-6.3 Astra, 161 of them playable in your browser. Each one credits its creator and links to the original post, and 21 come with the prompt the creator shared. They're grouped by genre below. GitHub can't play video, so click a thumbnail to watch it on agentplugins.pro, where you can also copy the creator's prompt in one click. Where the creator published the game, **Play** opens it.
+**English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+**255 games · 161 playable · 21 with the creator's prompt · updated Dec 16, 2026**
+
+A curated list of games people made with OpenAI's GPT-6.3 Astra, grouped by genre below. **Play** opens a game on the page where its creator published it. Click a thumbnail to watch the video on agentplugins.pro, where you can copy the creator's prompt in one click when they shared one (GitHub can't play video). Each game credits its creator and links to the original post.
 
 ### [Watch all 255 on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
-
-**255 games · 21 with the creator's prompt · 161 playable · updated Dec 16, 2026**
 
 **Star this repo to come back for more: new games are added as creators post them.**
 
@@ -31,9 +33,9 @@ In each section, the games with the creator's prompt come first, then the most l
 
 ## Recently added
 
-- **Dec 16, 2026:** 108 new games, including [A Futuristic Open-World City Built in 12 Hours](https://agentplugins.pro/ai-games/gpt-6-3-astra/twelve-hour-unreal-city-early-preview/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games), [Duskward, a Browser Action Game](https://agentplugins.pro/ai-games/gpt-6-3-astra/duskward-browser-vfx-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games) and [Underwater Infiltration Mission on Its Own Engine](https://agentplugins.pro/ai-games/gpt-6-3-astra/underwater-infiltration-mission/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games).
-- **Dec 14, 2026:** 54 new games, including [LINEA GT, a Racing Game from One Prompt](https://agentplugins.pro/ai-games/gpt-6-3-astra/linea-gt-racing-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games), [Open-World Racing Game Turned Cyberpunk](https://agentplugins.pro/ai-games/gpt-6-3-astra/cyberpunk-open-world-racing/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games) and [Formula Racer, Playable in a Browser](https://agentplugins.pro/ai-games/gpt-6-3-astra/formula-racer-browser/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games).
-- **Dec 13, 2026:** 93 new games, including [Aftershock, a Destruction Game](https://agentplugins.pro/ai-games/gpt-6-3-astra/aftershock-destruction-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games), [Afterlight, an Abandoned Pool with Real-Time Global Illumination](https://agentplugins.pro/ai-games/gpt-6-3-astra/afterlight-abandoned-pool/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games) and [Sunwind, a 3D World in One HTML File](https://agentplugins.pro/ai-games/gpt-6-3-astra/sunwind-3d-world-single-html/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games).
+- **Dec 16, 2026:** 108 new games, including [A Futuristic Open-World City Built in 12 Hours](https://agentplugins.pro/ai-games/gpt-6-3-astra/twelve-hour-unreal-city-early-preview/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games), [Duskward, a Browser Action Game](https://agentplugins.pro/ai-games/gpt-6-3-astra/duskward-browser-vfx-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games), and [Underwater Infiltration Mission on Its Own Engine](https://agentplugins.pro/ai-games/gpt-6-3-astra/underwater-infiltration-mission/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games).
+- **Dec 14, 2026:** 54 new games, including [LINEA GT, a Racing Game from One Prompt](https://agentplugins.pro/ai-games/gpt-6-3-astra/linea-gt-racing-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games), [Open-World Racing Game Turned Cyberpunk](https://agentplugins.pro/ai-games/gpt-6-3-astra/cyberpunk-open-world-racing/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games), and [Formula Racer, Playable in a Browser](https://agentplugins.pro/ai-games/gpt-6-3-astra/formula-racer-browser/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games).
+- **Dec 13, 2026:** 93 new games, including [Aftershock, a Destruction Game](https://agentplugins.pro/ai-games/gpt-6-3-astra/aftershock-destruction-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games), [Afterlight, an Abandoned Pool with Real-Time Global Illumination](https://agentplugins.pro/ai-games/gpt-6-3-astra/afterlight-abandoned-pool/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games), and [Sunwind, a 3D World in One HTML File](https://agentplugins.pro/ai-games/gpt-6-3-astra/sunwind-3d-world-single-html/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games).
 
 ## Games with the creator's prompt
 
