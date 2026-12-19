@@ -1,6 +1,6 @@
 # awesome-gpt-6.3-astra-games
 
-> 377 games people made with GPT-6.3 Astra, each crediting its creator and linking the original post; 24 with the creator's own prompt. Updated 2026-12-19.
+> 378 games people made with GPT-6.3 Astra, each crediting its creator and linking the original post; 24 with the creator's own prompt. Updated 2026-12-19.
 
 - [cases.jsonl](https://raw.githubusercontent.com/JackChen-me/awesome-gpt-6.3-astra-games/main/skills/gpt-6-3-astra-games/cases.jsonl): every entry, one JSON object per line (title, type, stack, creator, post, play link, prompt when shared, page on agentplugins.pro)
 - [SKILL.md](https://github.com/JackChen-me/awesome-gpt-6.3-astra-games/blob/main/skills/gpt-6-3-astra-games/SKILL.md): how an agent searches it. Install: `npx skills add JackChen-me/awesome-gpt-6.3-astra-games`

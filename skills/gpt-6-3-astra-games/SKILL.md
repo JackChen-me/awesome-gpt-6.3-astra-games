@@ -1,11 +1,11 @@
 ---
 name: gpt-6-3-astra-games
-description: "Find real games people made with GPT-6.3 Astra (377 so far): what they play like, which engine, the creator's own prompt when they shared one, and where to play them. Use when the user wants ideas, references or a prompt to start from for a game they want to make with GPT-6.3 Astra, Codex or Claude Code, asks what kinds of games GPT-6.3 Astra can make, or wants to make a game like one they saw."
+description: "Find real games people made with GPT-6.3 Astra (378 so far): what they play like, which engine, the creator's own prompt when they shared one, and where to play them. Use when the user wants ideas, references or a prompt to start from for a game they want to make with GPT-6.3 Astra, Codex or Claude Code, asks what kinds of games GPT-6.3 Astra can make, or wants to make a game like one they saw."
 ---
 
 # games made with GPT-6.3 Astra
 
-[awesome-gpt-6.3-astra-games](https://github.com/JackChen-me/awesome-gpt-6.3-astra-games) collects games made with GPT-6.3 Astra, 377 so far, 24 with the creator's prompt. Every entry is one line of `cases.jsonl` in this folder, the ones with a prompt first, then the most liked. A fresher copy, updated as new games are added:
+[awesome-gpt-6.3-astra-games](https://github.com/JackChen-me/awesome-gpt-6.3-astra-games) collects games made with GPT-6.3 Astra, 378 so far, 24 with the creator's prompt. Every entry is one line of `cases.jsonl` in this folder, the ones with a prompt first, then the most liked. A fresher copy, updated as new games are added:
 
 ```
 https://raw.githubusercontent.com/JackChen-me/awesome-gpt-6.3-astra-games/main/skills/gpt-6-3-astra-games/cases.jsonl
