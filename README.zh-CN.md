@@ -4,6 +4,8 @@
 
 **473 个游戏 · 331 个可试玩 · 27 个附作者提示词 · 2026年12月21日更新**
 
+**新合集：[用 Claude Opus 5.6 做的 41 个游戏](https://github.com/JackChen-me/awesome-claude-opus-5.6-games)**
+
 大家用 OpenAI 的 GPT-6.3 Astra 做的游戏，下面按类型分组。点 **试玩** 会打开作者发布游戏的页面。点缩略图可以在 agentplugins.pro 看视频，作者公开了提示词的，一键就能复制（GitHub 不能播放视频）。每个游戏都注明了作者，并链接到原帖。
 
 **用 GPT-6.3 Astra 做了游戏？[连同提示词投稿给我们](https://agentplugins.pro/ai-games/gpt-6-3-astra/submit/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)。每一件我们都会审，收录时署上你的名字。**
