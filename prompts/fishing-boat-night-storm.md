@@ -2,6 +2,8 @@
 
 By [Prasenjit](https://x.com/prasenx) · [View on X](https://x.com/prasenx/status/2131815679796052441) · [Play](https://starknightt.github.io/storm-run) · posted Dec 12, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/fishing-boat-night-storm/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://github.com/StarKnightt/storm-run/blob/master/PROMPT.md). It belongs to Prasenjit.
@@ -31,7 +33,5 @@ Write progress to PROGRESS.md after each round so the work can resume if the PC 
 Another video render (F:\jeep-howto) may be using the GPU. Before rendering the final film, wait until no ffmpeg.exe process from F:\jeep-howto is running (check every minute). Screenshots and checks are fine meanwhile.
 13 reference photos are already in refs\ from an earlier start; keep them and add more.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/fishing-boat-night-storm/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
 
 [All games in this collection](../README.md)

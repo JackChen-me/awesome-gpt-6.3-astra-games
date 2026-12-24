@@ -2,6 +2,8 @@
 
 By [Token Gremlin](https://x.com/TokenGremlin) · [View on X](https://x.com/TokenGremlin/status/2132062028676112460) · [Play](https://shuto-edenfall.tokengremlin.chatgpt.site/) · posted Dec 13, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/cyberpunk-open-world-racing/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/TokenGremlin/status/2132063169350615307). It belongs to Token Gremlin.
@@ -21,7 +23,5 @@ Leverage the most sophisticated capabilities of Blender, Three.js, WebGPU, proce
 
 Build everything from scratch without external assets. Take as much time as necessary, even several hours, continuously testing, iterating, and refining every detail. Prioritize photorealism, environmental density, immersion, cinematic visual fidelity, and smooth performance. Do not settle for shortcuts or unfinished placeholders.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/cyberpunk-open-world-racing/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
 
 [All games in this collection](../README.md)

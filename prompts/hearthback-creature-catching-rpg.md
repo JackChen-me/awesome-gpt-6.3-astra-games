@@ -2,6 +2,8 @@
 
 By [Nomad](https://x.com/wilhelmsenchris) · [View on X](https://x.com/wilhelmsenchris/status/2133188028822868109) · posted Dec 16, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/hearthback-creature-catching-rpg/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/wilhelmsenchris/status/2133188964861546612). It belongs to Nomad.
@@ -19,7 +21,5 @@ Let’s have at least 15–20 mins of really good gameplay just in this first vi
 
 Give me the view walking out of the house for the first time, one down in the village with all the little shops and then one a bit further out where you realise the whole thing is on the back of this massive animal. There will be other animals in the distance with other worlds on them that you can explore with your companions but let’s get Wick right first then we go from there.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/hearthback-creature-catching-rpg/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
 
 [All games in this collection](../README.md)

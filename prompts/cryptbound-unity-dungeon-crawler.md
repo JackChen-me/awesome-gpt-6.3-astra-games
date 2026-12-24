@@ -2,6 +2,8 @@
 
 By [Keijiro Takahashi](https://x.com/_kzr) · [View on X](https://x.com/_kzr/status/2132026125111230725) · posted Dec 13, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/cryptbound-unity-dungeon-crawler/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://github.com/keijiro/astra-cryptbound/blob/main/Docs/Prompts.md). It belongs to Keijiro Takahashi.
@@ -37,7 +39,5 @@ Copied word for word from [where the creator shared it](https://github.com/keiji
 
 なお、ゲームに必要なアセットの生成に unity-ai スキルをできるだけ活用してください。課金先としては keijiro を使用してください。ポイントには上限を設けません。必要な分を消費してください。また、生成にあたってユーザーに確認を求める必要はありません。生成や配置を全自動で進めてください。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/cryptbound-unity-dungeon-crawler/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
 
 [All games in this collection](../README.md)

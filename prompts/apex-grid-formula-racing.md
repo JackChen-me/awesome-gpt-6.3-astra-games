@@ -2,6 +2,8 @@
 
 By Steven Ran Cohen · [View on YouTube](https://www.youtube.com/watch?v=ePQCWcESLHI) · [Play](https://f1apex.com/) · submitted by the maker on Dec 22, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/apex-grid-formula-racing/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)**
+
 ## Prompt
 
 Steven Ran Cohen submitted it with the game. It belongs to Steven Ran Cohen.
@@ -442,7 +444,5 @@ The objective is to make players forget they are playing inside a browser.
 
 Begin with a comprehensive audit of the existing product, establish the development roadmap and proceed with continuous implementation, testing, optimization and staged production deployment.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/apex-grid-formula-racing/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
 
 [All games in this collection](../README.md)
