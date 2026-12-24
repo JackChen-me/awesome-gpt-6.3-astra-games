@@ -2,6 +2,8 @@
 
 By [David Shapiro (L/0)](https://x.com/DaveShapi) · [View on X](https://x.com/DaveShapi/status/2132133602838131064) · posted Dec 13, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/offroad-exploration-expeditions-style/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/DaveShapi/status/2132133602838131064). It belongs to David Shapiro (L/0).
@@ -13,7 +15,5 @@ okay so I watched your test, and... it's okay. precut trails misses the point of
 
 there should be minimal roads, if any. that's why I specified "EXPEDITIONS" --- there is no roads in that game, or just an occasional ancient wagon trail.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/offroad-exploration-expeditions-style/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
 
 [All games in this collection](../README.md)

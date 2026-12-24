@@ -2,6 +2,8 @@
 
 By [Token Gremlin](https://x.com/TokenGremlin) · [View on X](https://x.com/TokenGremlin/status/2132350678731215344) · [Play](https://hollow-wake.tokengremlin.chatgpt.site/) · posted Dec 14, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/hollow-wake-2-space-horror/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/TokenGremlin/status/2132350951847530984). It belongs to Token Gremlin.
@@ -33,7 +35,5 @@ Use Blender, Three.js, WebGPU, custom shaders, inverse kinematics, advanced phys
 
 Continuously render, visually inspect, test, and refine the actual game until it approaches the production quality of Dead Space (2023). Prioritize photorealism, artistic coherence, physical realism, and immersion over execution time. Do not settle for anything resembling an indie prototype.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/hollow-wake-2-space-horror/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
 
 [All games in this collection](../README.md)

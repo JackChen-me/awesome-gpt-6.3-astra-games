@@ -2,6 +2,8 @@
 
 By [Ali Romman](https://x.com/aliromman) · [View on X](https://x.com/aliromman/status/2132883397731377395) · posted Dec 15, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/one-shot-cyberpunk-city-racer/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/aliromman/status/2132921467285200954). It belongs to Ali Romman.
@@ -17,7 +19,5 @@ Make regular local Git commits with descriptive commit messages after each meani
 
 Build everything from scratch without external assets, and continuously test and refine until it looks and feels like a genuine AAA racing game with smooth 60+ FPS performance. You have complete creative freedom over the artistic direction, world design, vehicle and track. Make something extraordinary.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/one-shot-cyberpunk-city-racer/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
 
 [All games in this collection](../README.md)

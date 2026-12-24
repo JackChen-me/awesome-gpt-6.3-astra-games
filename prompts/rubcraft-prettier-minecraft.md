@@ -2,6 +2,8 @@
 
 By [Lazy Luigy](https://x.com/theLazyLuigi) · [View on X](https://x.com/theLazyLuigi/status/2132220618103992455) · [Play](https://lazyluigi.github.io/Rubcraft/) · posted Dec 13, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/rubcraft-prettier-minecraft/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://github.com/LazyLuigi/Rubcraft/blob/main/PROMPT.md). It belongs to Lazy Luigy.
@@ -45,7 +47,5 @@ The journey between landmarks is part of the spectacle. Stay low, accelerate ove
 
 Include a faster two-minute version. For the main flight, reduce cruising speed between landmarks by 30% while keeping the pace of the orbits. Give me a real-time player with eight chapters, pause, fullscreen and a timeline I can scrub through. If I rewind to the lighthouse, the rain should be there at exactly the same moment.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/rubcraft-prettier-minecraft/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
 
 [All games in this collection](../README.md)

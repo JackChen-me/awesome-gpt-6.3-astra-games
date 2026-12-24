@@ -2,6 +2,8 @@
 
 By [dumpling.sol](https://x.com/dumpling_sol) · [View on X](https://x.com/dumpling_sol/status/2134121909222621573) · [Play](https://runway-26-hornet.jlo357628.chatgpt.site/) · posted Dec 19, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/runway-26-hornet-flight-sim/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/dumpling_sol/status/2134121909222621573). It belongs to dumpling.sol.
@@ -58,7 +60,5 @@ Build the complete working game using real 3D geometry. No static mockups, place
 
 Continuously test, play, inspect screenshots, compare against the reference, fix bugs and improve graphics, physics and performance until the goal is achieved. Iterate autonomously for up to one hour, then deploy the finished playable game.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/runway-26-hornet-flight-sim/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
 
 [All games in this collection](../README.md)

@@ -2,6 +2,8 @@
 
 By [Avenox](https://x.com/Avenoxai) · [View on X](https://x.com/Avenoxai/status/2131502600424149452) · posted Dec 11, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/last-trace-hoverboard-speedrun/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/Avenoxai/status/2131506593590116819). It belongs to Avenox.
@@ -28,7 +30,5 @@ Save the finished video here
 
 If the name is taken, append -v02, -v03 and so on before .mp4. Keep source files and temporary frames in the project folder. Check the duration, frame count and audio with ffprobe. Watch the rail catch, shortcut and finish at full speed. Fix any clipping, missed cues or unreadable action and render again if needed. Report the verified MP4 path and how to play.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/last-trace-hoverboard-speedrun/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
 
 [All games in this collection](../README.md)

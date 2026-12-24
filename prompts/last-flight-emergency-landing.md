@@ -2,6 +2,8 @@
 
 By [Diego \| AI 🚀 - e/acc](https://x.com/diegocabezas01) · [View on X](https://x.com/diegocabezas01/status/2134635931940401166) · [Play](https://gptaiacademy.com/experiments/the-last-flight/) · posted Dec 20, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/last-flight-emergency-landing/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/diegocabezas01/status/2134635935568429338). It belongs to Diego \| AI 🚀 - e/acc.
@@ -285,7 +287,5 @@ Then I want them to experience the sudden realization that the fate of everyone 
 
 Make every decision serve that moment.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/last-flight-emergency-landing/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
 
 [All games in this collection](../README.md)

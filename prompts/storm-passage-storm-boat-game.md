@@ -2,6 +2,8 @@
 
 By [goldtooth.exe](https://x.com/0xGoldTooth) · [View on X](https://x.com/0xGoldTooth/status/2132183321002029304) · [Play](https://storm-passage.pages.dev) · posted Dec 13, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/storm-passage-storm-boat-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://github.com/0xGoldTooth/storm-passage/blob/main/prompt.md). It belongs to goldtooth.exe.
@@ -15,7 +17,5 @@ Use the WebGPU blueprint as a reference. You have the freedom to change any part
 
 Play it yourself and watch how the boat, water, and light interact from different angles. Keep refining anything that gives away the simulation. Only show me the finished scene when, in your judgment, it’s virtually indistinguishable from real footage.
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/storm-passage-storm-boat-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
 
 [All games in this collection](../README.md)

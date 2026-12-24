@@ -2,6 +2,8 @@
 
 By [すぐる \| ChatGPTガチ勢 𝕏](https://x.com/SuguruKun_ai) · [View on X](https://x.com/SuguruKun_ai/status/2131953259095204072) · [Play](https://sites.uravation.com/shibuya-afterglow/) · posted Dec 13, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/shibuya-open-world-driving-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://x.com/SuguruKun_ai/status/2131953276686049459). It belongs to すぐる \| ChatGPTガチ勢 𝕏.
@@ -27,7 +29,5 @@ Copied word for word from [where the creator shared it](https://x.com/SuguruKun_
 - 一部ができない時は残りを仕上げ、できなかった物と理由を最後に書く。
 - 6時間かけて、できる限り良い物にしてください。
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/shibuya-open-world-driving-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
 
 [All games in this collection](../README.md)

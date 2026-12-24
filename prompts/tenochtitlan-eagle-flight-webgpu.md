@@ -2,6 +2,8 @@
 
 By [nim](https://x.com/eminimnim) · [View on X](https://x.com/eminimnim/status/2132952592451829777) · [Play](https://nim442.github.io/cdmx-eagle/) · posted Dec 15, 2026
 
+**[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/tenochtitlan-eagle-flight-webgpu/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)**
+
 ## Prompt
 
 Copied word for word from [where the creator shared it](https://github.com/nim442/cdmx-eagle/blob/main/prompts/README.md). It belongs to nim.
@@ -85,7 +87,5 @@ also i think the camera is too janky/snesitive when we turn like we can probbay 
 
 also for the eagle thing i want to post cdmx to prod so i want a 120fps video of the eale skimmint he main canal and then flying where youc an see the entire thing and like turning idk make a cool video
 ```
-
-[Watch the video and copy the prompt on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/tenochtitlan-eagle-flight-webgpu/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
 
 [All games in this collection](../README.md)
