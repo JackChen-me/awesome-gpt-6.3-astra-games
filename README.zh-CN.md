@@ -29,6 +29,8 @@
 npx skills add JackChen-me/awesome-gpt-6.3-astra-games
 ```
 
+**自己动手做：** [AI 游戏提示词怎么写：36 条真提示词的共同点](https://agentplugins.pro/zh/guides/write-an-ai-game-prompt/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
+
 ## 目录
 
 - [最近更新](#最近更新)

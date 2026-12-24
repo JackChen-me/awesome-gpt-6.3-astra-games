@@ -29,6 +29,8 @@ A curated list of games people made with OpenAI's GPT-6.3 Astra, grouped by genr
 npx skills add JackChen-me/awesome-gpt-6.3-astra-games
 ```
 
+**Make your own:** [How to write a prompt for an AI game: what 36 real prompts have in common](https://agentplugins.pro/guides/write-an-ai-game-prompt/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
+
 ## Contents
 
 - [Recently added](#recently-added)
