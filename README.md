@@ -4,7 +4,7 @@
 
 **474 games · 332 playable · 28 with the creator's prompt · updated Dec 22, 2026**
 
-**New: [41 games made with Claude Opus 5.6](https://github.com/JackChen-me/awesome-claude-opus-5.6-games)**
+**New: [52 games made with Claude Opus 5.6](https://github.com/JackChen-me/awesome-claude-opus-5.6-games)**
 
 A curated list of games people made with OpenAI's GPT-6.3 Astra, grouped by genre below. **Play** opens a game on the page where its creator published it. Click a thumbnail to watch the video on agentplugins.pro, where you can copy the creator's prompt in one click when they shared one (GitHub can't play video). Each game credits its creator and links to the original post.
 

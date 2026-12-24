@@ -4,7 +4,7 @@
 
 **474本のゲーム · プレイ可能 332本 · 作者のプロンプト付き 28本 · 2026年12月22日更新**
 
-**新しいリスト：[Claude Opus 5.6 で作られた41本のゲーム](https://github.com/JackChen-me/awesome-claude-opus-5.6-games)**
+**新しいリスト：[Claude Opus 5.6 で作られた52本のゲーム](https://github.com/JackChen-me/awesome-claude-opus-5.6-games)**
 
 OpenAI の GPT-6.3 Astra で作られたゲームを集めたリストです。下にジャンル別に並べています。**プレイ** を押すと、作者がゲームを公開しているページが開きます。サムネイルを押すと agentplugins.pro で動画を見られ、作者がプロンプトを公開していればワンクリックでコピーできます（GitHub では動画を再生できません）。どのゲームにも作者名と元の投稿へのリンクを付けています。
 
