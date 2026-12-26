@@ -1,11 +1,11 @@
 ---
 name: gpt-6-3-astra-games
-description: "Find real games people made with GPT-6.3 Astra (474 so far): what they play like, which engine, the creator's own prompt when they shared one, and where to play them. Use when the user wants ideas, references or a prompt to start from for a game they want to make with GPT-6.3 Astra, Codex or Claude Code, asks what kinds of games GPT-6.3 Astra can make, or wants to make a game like one they saw."
+description: "Find real games people made with GPT-6.3 Astra (475 so far): what they play like, which engine, the creator's own prompt when they shared one, and where to play them. Use when the user wants ideas, references or a prompt to start from for a game they want to make with GPT-6.3 Astra, Codex or Claude Code, asks what kinds of games GPT-6.3 Astra can make, or wants to make a game like one they saw."
 ---
 
 # games made with GPT-6.3 Astra
 
-[awesome-gpt-6.3-astra-games](https://github.com/JackChen-me/awesome-gpt-6.3-astra-games) collects games made with GPT-6.3 Astra, 474 so far, 28 with the creator's prompt. Every entry is one line of `cases.jsonl` in this folder, the ones with a prompt first, then the most liked. A fresher copy, updated as new games are added (we count how often it's fetched, to see whether this skill gets used):
+[awesome-gpt-6.3-astra-games](https://github.com/JackChen-me/awesome-gpt-6.3-astra-games) collects games made with GPT-6.3 Astra, 475 so far, 29 with the creator's prompt. Every entry is one line of `cases.jsonl` in this folder, the ones with a prompt first, then the most liked. A fresher copy, updated as new games are added (we count how often it's fetched, to see whether this skill gets used):
 
 ```
 https://agentplugins.pro/skill-data/gpt-6-3-astra-games/cases.jsonl

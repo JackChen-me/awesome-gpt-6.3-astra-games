@@ -2,7 +2,7 @@
 
 [English](other.md) · [简体中文](other.zh-CN.md) · **日本語**
 
-**[agentplugins.pro で全474本を見る →](https://agentplugins.pro/ja/ai-games/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)** · [リスト全体に戻る](../README.ja.md)
+**[agentplugins.pro で全475本を見る →](https://agentplugins.pro/ja/ai-games/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)** · [リスト全体に戻る](../README.ja.md)
 
 - **[Sunwind：単一の HTML ファイルで動く3D世界](https://agentplugins.pro/ai-games/gpt-6-3-astra/sunwind-3d-world-single-html/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)** · 制作：[Token Gremlin](https://x.com/TokenGremlin) · [X で見る](https://x.com/TokenGremlin/status/2131553197080576035) · [プロンプト](https://agentplugins.pro/ai-games/gpt-6-3-astra/sunwind-3d-world-single-html/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games#prompt)<br>自転車で走り回れる3Dのオープンワールドで、1時間11分で作られました。15MB 未満の単一の HTML ファイルだけでブラウザ上で動き、外部アセットは使っていません。
 - **[Bellmore：鐘のゲーム](https://agentplugins.pro/ai-games/gpt-6-3-astra/bellmore-bell-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)** · 制作：[Theo - t3.gg](https://x.com/theo) · [X で見る](https://x.com/theo/status/2131600272317468776) · [プロンプト](https://agentplugins.pro/ai-games/gpt-6-3-astra/bellmore-bell-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games#prompt)<br>Theo は GPT-6.3 Astra に鐘のゲームを作らせ、さらに cron を設定して、1時間ごとにスレッドへ「More bells.」と送るようにしました。

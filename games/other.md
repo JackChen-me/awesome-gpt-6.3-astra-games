@@ -2,7 +2,7 @@
 
 **English** · [简体中文](other.zh-CN.md) · [日本語](other.ja.md)
 
-**[Watch all 474 on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)** · [Back to the whole list](../README.md)
+**[Watch all 475 on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)** · [Back to the whole list](../README.md)
 
 - **[Sunwind, a 3D World in One HTML File](https://agentplugins.pro/ai-games/gpt-6-3-astra/sunwind-3d-world-single-html/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)** · by [Token Gremlin](https://x.com/TokenGremlin) · [View on X](https://x.com/TokenGremlin/status/2131553197080576035) · [Prompt](https://agentplugins.pro/ai-games/gpt-6-3-astra/sunwind-3d-world-single-html/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games#prompt)<br>An open 3D world you ride through on a bike, built in 1 hour 11 minutes. It runs in the browser from a single HTML file under 15 MB, with no external assets.
 - **[Bellmore, a Game About Bells](https://agentplugins.pro/ai-games/gpt-6-3-astra/bellmore-bell-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)** · by [Theo - t3.gg](https://x.com/theo) · [View on X](https://x.com/theo/status/2131600272317468776) · [Prompt](https://agentplugins.pro/ai-games/gpt-6-3-astra/bellmore-bell-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games#prompt)<br>Theo told GPT-6.3 Astra to make a game about bells, then set a cron to send "More bells." to the thread every hour.
