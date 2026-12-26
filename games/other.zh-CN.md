@@ -2,7 +2,7 @@
 
 [English](other.md) · **简体中文** · [日本語](other.ja.md)
 
-**[在 agentplugins.pro 看全部 474 个游戏 →](https://agentplugins.pro/zh/ai-games/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)** · [回到完整清单](../README.zh-CN.md)
+**[在 agentplugins.pro 看全部 475 个游戏 →](https://agentplugins.pro/zh/ai-games/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)** · [回到完整清单](../README.zh-CN.md)
 
 - **[Sunwind，装进一个 HTML 文件的 3D 世界](https://agentplugins.pro/ai-games/gpt-6-3-astra/sunwind-3d-world-single-html/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)** · 作者：[Token Gremlin](https://x.com/TokenGremlin) · [在 X 上查看](https://x.com/TokenGremlin/status/2131553197080576035) · [提示词](https://agentplugins.pro/ai-games/gpt-6-3-astra/sunwind-3d-world-single-html/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games#prompt)<br>一个可以骑自行车穿行的开放 3D 世界，用时 1 小时 11 分钟。它是单个不到 15 MB 的 HTML 文件，在浏览器里运行，不依赖任何外部素材。
 - **[Bellmore，一款关于铃铛的游戏](https://agentplugins.pro/ai-games/gpt-6-3-astra/bellmore-bell-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)** · 作者：[Theo - t3.gg](https://x.com/theo) · [在 X 上查看](https://x.com/theo/status/2131600272317468776) · [提示词](https://agentplugins.pro/ai-games/gpt-6-3-astra/bellmore-bell-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games#prompt)<br>Theo 让 GPT-6.3 Astra 做一款关于铃铛的游戏，然后设了一个 cron 定时任务，每小时往对话里发一句「More bells.」。
