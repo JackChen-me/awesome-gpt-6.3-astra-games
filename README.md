@@ -6,6 +6,8 @@
 
 Astra 6.3 games are games people made with OpenAI's GPT-6.3 Astra. Press **Play** to open one on the page where its creator published it, or click a thumbnail to watch the video on agentplugins.pro and copy the creator's prompt when there is one. Every game credits its creator and links to the original post.
 
+**Making your own? [See what 36 real prompts share](https://agentplugins.pro/guides/write-an-ai-game-prompt/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games).**
+
 **Made a game with GPT-6.3 Astra? [Submit it with your prompt](https://agentplugins.pro/ai-games/gpt-6-3-astra/submit/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games). We review every one and credit you.**
 
 ### [Watch all 475 on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
@@ -28,8 +30,6 @@ Ranked by Play clicks on agentplugins.pro since Dec 15. Controls and download si
 ```bash
 npx skills add JackChen-me/awesome-gpt-6.3-astra-games
 ```
-
-**Make your own:** [How to write a prompt for an AI game: what 36 real prompts have in common](https://agentplugins.pro/guides/write-an-ai-game-prompt/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
 
 ## Contents
 
