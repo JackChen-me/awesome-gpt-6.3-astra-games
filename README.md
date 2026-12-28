@@ -8,6 +8,8 @@ Astra 6.3 games are games people made with OpenAI's GPT-6.3 Astra. Press **Play*
 
 **Making your own? [See what 36 real prompts share](https://agentplugins.pro/guides/write-an-ai-game-prompt/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games).**
 
+**Same prompt, two models.** We gave Claude Opus 5.6 the prompts of ten of these games, word for word. Play both versions of each. [Compare the games](https://agentplugins.pro/compare/opus-5-6-vs-gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
+
 **Made a game with GPT-6.3 Astra? [Submit it with your prompt](https://agentplugins.pro/ai-games/gpt-6-3-astra/submit/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games). We review every one and credit you.**
 
 ### [Watch all 475 on agentplugins.pro →](https://agentplugins.pro/ai-games/gpt-6-3-astra/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)
