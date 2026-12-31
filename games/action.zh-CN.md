@@ -2,7 +2,7 @@
 
 [English](action.md) · **简体中文** · [日本語](action.ja.md)
 
-**[在 agentplugins.pro 看全部 48 个 →](https://agentplugins.pro/zh/ai-games/gpt-6-3-astra/?genre=action&utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)** · [回到完整清单](../README.zh-CN.md)
+**[在 agentplugins.pro 查看全部 48 个 →](https://agentplugins.pro/zh/ai-games/gpt-6-3-astra/?genre=action&utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)** · [回到完整清单](../README.zh-CN.md)
 
 - **[Aftershock，一款破坏游戏](https://agentplugins.pro/ai-games/gpt-6-3-astra/aftershock-destruction-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)** · 作者：[Matt Shumer](https://x.com/mattshumer_) · [在 X 上查看](https://x.com/mattshumer_/status/2131474253505573013) · [试玩](https://www.spawn.co/@mattshumer/aftershock) · [提示词](https://agentplugins.pro/ai-games/gpt-6-3-astra/aftershock-destruction-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games#prompt)<br>一款物理破坏游戏，Matt Shumer 说是 GPT-6.3 Astra 一次生成的。后来又加了一张邮轮地图 Capsize。发布在 Spawn 上，可以在那里试玩。
 - **[海盗船炮战](https://agentplugins.pro/ai-games/gpt-6-3-astra/pirate-ship-cannon-battle-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games)** · 作者：[あかくま屋](https://x.com/akakuma0219) · [在 X 上查看](https://x.com/akakuma0219/status/2131561938668945746) · [试玩](https://blacktide.ododo1981.chatgpt.site) · [提示词](https://agentplugins.pro/ai-games/gpt-6-3-astra/pirate-ship-cannon-battle-game/?utm_source=github&utm_medium=readme&utm_campaign=awesome-gpt-6.3-astra-games#prompt)<br>一场海战：海盗船在惊涛骇浪中绕着礁石小岛互相开炮，调整航向、抢占位置很关键。只用 Three.js 做成，没用 Blender，用时 20 分钟。
